@@ -21,7 +21,7 @@
   "devDependencies": {
     "@astrojs/sitemap": "^3.7.8",
     "@cantoo/pdf-lib": "^2.11.1",
-    "@fontsource-variable/bricolage-grotesque": "^5.3.1",
+    "@fontsource-variable/bricolage-grotesque": "^5.3.2",
     "astro": "^7.5.0",
     "esbuild": "^0.28.2",
     "yaml": "^2.9.1"
