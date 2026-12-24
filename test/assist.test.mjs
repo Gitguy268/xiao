@@ -41,6 +41,7 @@ test('a page becomes numbered passages, and the question picks the evidence', ()
 
 test('link text: scripts, styles and markup are gone', () => {
   assert.equal(textOfHtml('<head><title>x</title></head><script>alert(1)</script><p>Hello &amp; welcome</p><style>p{}</style><div>Bye</div>'), 'Hello & welcome\nBye');
+  assert.equal(textOfHtml('<p>Write &amp;lt;b&amp;gt; for bold</p>'), 'Write &lt;b&gt; for bold');
 });
 
 test('answers must cite passages that were given; none cited means unsupported', () => {
